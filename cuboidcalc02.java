@@ -20,7 +20,6 @@ public class cuboidcalc02 {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
 
-        // Single interactive cuboid (e.g., length=4, width=3, height=5)
         System.out.print("Enter the length: ");
         int length = input.nextInt();
 
