@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class CylinderConeAttendanceNo {
+public class CylinderCone02{
     static double circleArea(double r) {
         return Math.PI * r * r;
     }

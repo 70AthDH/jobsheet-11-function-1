@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class CubePyramidAttendanceNo {
+public class CubePyramid02 {
     static int squareArea(int s) {
         return s * s;
     }

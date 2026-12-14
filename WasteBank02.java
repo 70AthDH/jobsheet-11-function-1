@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class WasteBankAttendanceNo {
+public class WasteBank02 {
     static final double PRICE_PER_KG = 3000;
 
     static double[] inputDeposits(int n) {
